@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>AURA · Digital Life, Done Right</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="prog"></div>
+  <div id="cur"><div class="st"></div></div>
+  <canvas id="cf"></canvas>
+
+  <div id="hud" title="Complete each chapter to grow your Aura">
+    <div class="ring"><b id="hn">0/6</b></div>
+    <div>
+      <small>YOUR AURA</small>
+      <span id="hl">Newcomer</span>
+    </div>
+  </div>
+
+  <nav id="nav" aria-label="Chapters"></nav>
+
+  <header class="hero" id="top">
+    <div class="blob b1" data-speed="0.25"></div>
+    <div class="blob b2" data-speed="-0.2"></div>
+    <div class="blob b3" data-speed="0.35"></div>
+    <div>
+      <h1 id="h1" aria-label="Live online. Stay yourself."></h1>
+      <p>Six chapters on staying safe, being kind and keeping your balance in a digital world. Scroll in.</p>
+      <a class="btn" href="#safe" data-go>Begin the journey</a>
+    </div>
+  </header>
+
+  <div class="mq" aria-hidden="true">
+    <div id="mq"></div>
+  </div>
+
+  <section class="mf">
+    <p id="mf">The internet is where we learn, play and connect. Make it safe, make it kind, make it balanced, and it works for you.</p>
+  </section>
+
+  <main id="chapters"></main>
+
+  <footer>
+    <div class="footer-card rv">
+      <span class="footer-brand">AURA · Digital Life, Done Right</span>
+      <b>Be safe. Be kind. Be balanced.</b>
+      <p class="footer-note">
+        If someone is hurting you online, tell a trusted adult and use block and report tools.
+      </p>
+      <a class="btn sm" href="#top" data-go>Back to top &uarr;</a>
+      <div class="footer-bar">
+        <p class="copy">&copy; 2026 Suvin <span>&middot; All rights reserved.</span></p>
+        <span class="footer-meta">Six chapters for a healthier digital life</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
